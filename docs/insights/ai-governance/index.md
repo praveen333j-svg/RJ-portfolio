@@ -15,6 +15,11 @@ This is an evolving body of independent work, informed by Australian and global 
 <p><a href="australias-ai-governance-moment/">Read the article →</a></p>
 </div>
 <div class="card">
+<h3>National AI Plan, One Year On</h3>
+<p>The Plan is landing its platforms, guidance and grants. Its binding parts, the AI Standards, frontier duties and data centre rules, are still announced, not law.</p>
+<p><a href="national-ai-plan-one-year-on/">Read the article →</a></p>
+</div>
+<div class="card">
 <h3>The Amplification Paradox</h3>
 <p>Why every efficiency gain achieved on the way up can become damage amplification on the way down.</p>
 <p><a href="../../playbooks/ai-security-amplification-paradox/">Read the analysis →</a></p>

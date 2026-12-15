@@ -1,8 +1,4 @@
-<span class="section-label">Leadership</span>
-
 # Leadership Operating Principles
-
-<br>
 
 <div class="foundation-banner">
 <h3>A Foundation for the Future</h3>

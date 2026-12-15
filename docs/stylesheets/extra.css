@@ -52,8 +52,9 @@
 .md-typeset h1 {
   color: #ffffff;
   font-weight: 800;
-  font-size: 2.2rem;
+  font-size: 1.8rem;
   letter-spacing: -0.5px;
+  margin-bottom: 0.5rem;
 }
 
 .md-typeset h2 {
@@ -289,7 +290,7 @@
 
 /* ── Misc ── */
 .md-content__inner {
-  padding-top: 1.5rem;
+  padding-top: 0.2rem;
 }
 
 strong {
@@ -603,23 +604,25 @@ strong {
   }
 }
 
-/* ── Compact page header ──
-   Add { .title-compact } to a page's H1 to pull the first cards up
-   into the first screen (used on the AI Governance overview). */
-.md-content__inner:has(> h1.title-compact) {
-  padding-top: 0.2rem;
-}
-
-.md-typeset h1.title-compact {
-  font-size: 1.8rem;
-  margin-bottom: 0.5rem;
-}
-
-.md-typeset h1.title-compact ~ h2:first-of-type {
-  margin-top: 1rem;
+/* ── Compact page header (all pages) ──
+   Keeps the space above and below the page title tight so the first
+   real content shows on the first screen. */
+/* Category chip on article pages sits close to the title */
+.md-typeset .section-label {
   margin-bottom: 0;
 }
 
-.md-typeset h1.title-compact ~ .card-grid {
+.md-typeset p:has(> .section-label:only-child) {
+  margin: 0.4rem 0 0.5rem;
+}
+
+/* Sub-title directly under the title, or first heading after a one-paragraph intro */
+.md-typeset h1 + h2,
+.md-typeset h1 + p + h2 {
+  margin-top: 1rem;
+}
+
+.md-typeset h2 + .card-grid,
+.md-typeset h1 + p + .card-grid {
   margin-top: 16px;
 }

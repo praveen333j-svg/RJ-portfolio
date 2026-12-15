@@ -1,4 +1,4 @@
-# AI Governance { .title-compact }
+# AI Governance
 
 Practical perspectives on governing AI safely in regulated environments — where accountability, assurance, implementation discipline and public trust need to work together.
 

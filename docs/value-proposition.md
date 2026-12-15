@@ -1,5 +1,3 @@
-<span class="section-label">Value Proposition</span>
-
 # What I Bring to Your Organisation
 
 As **cloud, data, and AI** reshape financial services, I help organisations modernise safely, strengthen resilience, and drive transformation across **cards, payments, and digital platforms** — with a 25+ year record of delivering at scale across Australia and APAC.

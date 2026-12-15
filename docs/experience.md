@@ -1,5 +1,3 @@
-<span class="section-label">Experience & Delivery</span>
-
 # Experience & Delivery
 
 Enterprise Transformation & Program Delivery Leader with 25+ years across banking, cards and payments — specialising in regulated platform modernisation, large-scale account migration, cutover readiness and technology delivery across Australia and APAC.

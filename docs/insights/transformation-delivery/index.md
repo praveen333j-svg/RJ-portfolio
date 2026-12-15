@@ -1,5 +1,3 @@
-<span class="section-label">Insights</span>
-
 # Transformation Delivery
 
 Practical lessons from 25+ years leading complex transformation across banking, cards and payments — from global delivery and recovery through to migration readiness, governance and operational resilience.

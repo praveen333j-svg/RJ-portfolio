@@ -1,10 +1,6 @@
-<span class="section-label">Insights</span>
-
-# AI Governance
+# AI Governance { .title-compact }
 
 Practical perspectives on governing AI safely in regulated environments — where accountability, assurance, implementation discipline and public trust need to work together.
-
-This is an evolving body of independent work, informed by Australian and global policy developments, responsible-adoption practice and the realities of enterprise transformation delivery.
 
 ## Featured analysis
 
@@ -30,5 +26,7 @@ This is an evolving body of independent work, informed by Australian and global 
 <p><a href="../../playbooks/ai-security-amplification-paradox/">Read the analysis →</a></p>
 </div>
 </div>
+
+This is an evolving body of independent work, informed by Australian and global policy developments, responsible-adoption practice and the realities of enterprise transformation delivery.
 
 > *Independent analysis. The views expressed are personal and do not represent an employer or constitute legal or regulatory advice.*

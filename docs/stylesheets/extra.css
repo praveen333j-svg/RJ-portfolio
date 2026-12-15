@@ -602,3 +602,24 @@ strong {
     text-align: center;
   }
 }
+
+/* ── Compact page header ──
+   Add { .title-compact } to a page's H1 to pull the first cards up
+   into the first screen (used on the AI Governance overview). */
+.md-content__inner:has(> h1.title-compact) {
+  padding-top: 0.2rem;
+}
+
+.md-typeset h1.title-compact {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.md-typeset h1.title-compact ~ h2:first-of-type {
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+
+.md-typeset h1.title-compact ~ .card-grid {
+  margin-top: 16px;
+}

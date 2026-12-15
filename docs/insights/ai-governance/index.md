@@ -20,6 +20,11 @@ This is an evolving body of independent work, informed by Australian and global 
 <p><a href="national-ai-plan-one-year-on/">Read the article →</a></p>
 </div>
 <div class="card">
+<h3>Australia's AI Partnerships</h3>
+<p>MoUs with the UK, Canada, Singapore, Microsoft and Anthropic, and a run of global declarations. Most are non-binding, and the big money sits outside them.</p>
+<p><a href="australia-ai-partnerships/">Read the article →</a></p>
+</div>
+<div class="card">
 <h3>The Amplification Paradox</h3>
 <p>Why every efficiency gain achieved on the way up can become damage amplification on the way down.</p>
 <p><a href="../../playbooks/ai-security-amplification-paradox/">Read the analysis →</a></p>

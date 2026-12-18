@@ -640,13 +640,11 @@ strong {
   gap: 10px;
   min-width: 0;
   padding: 20px;
-  border-color: var(--md-default-fg-color--lightest);
-  border-left-width: 1px;
   border-radius: 6px;
 }
 
 .md-typeset .ai-governance-grid .card h3 {
-  color: var(--md-default-fg-color) !important;
+  color: #00d4d8 !important;
   font-size: 20px;
   font-weight: 600;
   line-height: 1.3;

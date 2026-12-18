@@ -114,3 +114,12 @@
   .md-typeset .stat-grid { grid-template-columns: minmax(0,1fr); }
   .md-main::before { background-attachment: scroll; }
 }
+
+/* Keep the site's teal accents: stripes and titles on cards, principles, role and value cards */
+.md-typeset .card { border-left: 3px solid #00d4d8; }
+.md-typeset .principle { border-left: 3px solid #00d4d8; }
+.md-typeset .role-card { border-top: 3px solid #00d4d8; }
+.md-typeset .value-card { border-top: 4px solid #00d4d8; }
+.md-typeset :is(.card, .principle) h3,
+.md-typeset .value-card h4 { color: #00d4d8 !important; }
+.md-typeset .role-card h3 { color: #ffffff !important; }

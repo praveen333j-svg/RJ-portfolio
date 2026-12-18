@@ -4,7 +4,7 @@ Practical perspectives on governing AI safely in regulated environments — wher
 
 ## Featured analysis
 
-<div class="card-grid">
+<div class="card-grid ai-governance-grid">
 <div class="card">
 <h3>Australia's AI Governance Moment</h3>
 <p>Australia's governance gap is ownership, not activity — and closing it is a delivery program, not a drafting exercise.</p>

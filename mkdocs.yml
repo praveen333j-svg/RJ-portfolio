@@ -20,6 +20,7 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/rdj7-executive.css
 
 plugins:
   - search

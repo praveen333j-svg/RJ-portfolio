@@ -19,8 +19,8 @@ theme:
     - "toc.integrate"
 
 extra_css:
-  - stylesheets/extra.css
-  - stylesheets/rdj7-executive.css
+  - stylesheets/extra.css?v=20261218
+  - stylesheets/rdj7-executive.css?v=20261218
 
 plugins:
   - search

@@ -1,4 +1,4 @@
-.md-main { --rdj-wave: url("../assets/rdj7-wave.png"); }
+.md-main { --rdj-wave: url("/assets/rdj7-wave.png"); }
 [data-md-color-scheme="slate"] {
   --rdj-canvas: #080e1a;
   --rdj-panel: rgba(13,22,38,.72);
